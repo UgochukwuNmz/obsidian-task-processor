@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-task-processor",
+	"name": "Task Processor",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "A keyboard-driven inbox processing system for tasks. Process all properties for each task with single keystrokes.",
+	"author": "Emmanuel Ihim",
+	"authorUrl": "",
+	"isDesktopOnly": true
+}

@@ -1,0 +1,20 @@
+# Build artifacts
+main.js
+
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+*.sublime-*
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin data (user-specific)
+data.json
+
+# Claude Code
+.claude/
